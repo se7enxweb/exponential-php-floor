@@ -44,6 +44,8 @@ by hand.
 | 1.1.12, 1.2.12, 1.3.12 | 8.0; 8.1 to 8.3; 8.4 and later | The sets of 1.1.11, 1.2.11 and 1.3.11 with cjw_newsletter `~4.3.0` (saved segments of a list and a welcome series per list). 1.0.x stays on cjw_newsletter 4.2, which is the last line for PHP 7.4. |
 | 1.0.9, 1.1.13, 1.2.13, 1.3.13 | 7.4 (without support); 8.0; 8.1 to 8.3; 8.4 and later | The sets of 1.0.8, 1.1.12, 1.2.12 and 1.3.12 with the Twig releases of 2026-11-25, which carry the fixes of Twig 3.31.0 and 3.31.1 (CVE-2026-133764, -133767, -133768, -133770, -133771, -133772): se7enxweb/twig `~2.16.6 \|\| ~3.11.5` (7.4), `~2.16.6 \|\| ~3.19.2` (8.0), twig/twig `^2.16.6 \|\| ^3.31.1 \|\| ~3.19.2` (8.1 and later). Composer's security blocking refused se7enxweb/twig 2.16.5, 3.11.4 and 3.19.1 once those advisories were published, so 1.0.8 and 1.1.12 could not be installed. |
 | 1.3.14  | 8.4 and later | The set of 1.3.13, plus the official MCP PHP SDK, `mcp/sdk` ^0.10, and the PSR-7 implementation its HTTP transport needs, `nyholm/psr7` ^1.8: tron 0.0.0.15 and later run the MCP protocol on the SDK where it is installed. The SDK needs PHP 8.2; 1.2.x covers PHP 8.1 as well and so leaves it out (on PHP 8.2 and 8.3 it can be added with `composer require mcp/sdk nyholm/psr7`, and tron uses its own frozen protocol layer without it). The SDK's `php-http/discovery` is a Composer plugin: the kernel's `config.allow-plugins` lists it. |
+| 1.1.14, 1.2.14, 1.3.15 | 8.0; 8.1 to 8.3; 8.4 and later | The sets of 1.1.13, 1.2.13 and 1.3.14, plus Exponential Code, the browser workbench of the administration: exp_code ~0.0.0.1 and exponential-editor-assets ~0.0.0.1. Both need PHP 8.0, so 1.0.x leaves them out. |
+| 1.1.15, 1.2.15, 1.3.16 | 8.0; 8.1 to 8.3; 8.4 and later | The sets of 1.1.14, 1.2.14 and 1.3.15, plus exp_oe_tiptap ~0.1.19, the Tiptap based online editor for ezxmltext fields, switchable with the Online Editor. It needs PHP 8.0, so 1.0.x leaves it out. |
 
 The numbers are chosen to read in PHP order: a higher minor version always means a higher
 PHP floor. Composer installs the highest version whose `php` requirement the running PHP meets
@@ -102,6 +104,8 @@ On PHP 7.4 Composer leaves out what cannot run there, and the kernel says so ins
   exp_enhanced_link, expai, expchangeclass, ezownerchange 1.4 and the CJW theme packages
   declare PHP 8.0 and are not installed on PHP 7.4. xrowextract and sevenx_dse do not run on
   PHP 7.4 and are left out by 1.0.1 and later. ezodf is installed on PHP 7.4 from 1.0.2 (ezodf 7.0.4).
+- Exponential Code (exp_code, exponential-editor-assets) and the Tiptap online editor (exp_oe_tiptap) need PHP 8.0;
+  on PHP 7.4 rich text is edited with the Online Editor (ezoe) alone.
 
 ## Maintaining it
 
