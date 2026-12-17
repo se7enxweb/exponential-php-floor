@@ -1,6 +1,6 @@
 {
     "name": "se7enxweb/exponential-php-floor",
-    "description": "Lets Exponential 6.0.15 and later install on every PHP version it supports (7.4 to 8.5): each version of this metapackage belongs to one PHP range and requires the extension releases and libraries that run there, so Composer chooses the right set by itself.",
+    "description": "Lets Exponential 6.0.15 and later install on every PHP version it supports (7.4 to 8.6): each version of this metapackage belongs to one PHP range and requires the extension releases and libraries that run there, so Composer chooses the right set by itself.",
     "type": "metapackage",
     "keywords": [
         "exponential",
