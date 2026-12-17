@@ -3,7 +3,7 @@
 A Composer metapackage that lets **Exponential 6.0.15 and later** install on every PHP
 version it runs on, with Composer's security blocking left on.
 
-> **Supported: PHP 8.0 to 8.5. Usable without support: PHP 7.4 (Exponential 6.0.15 and later).**
+> **Supported: PHP 8.0 to 8.6. Usable without support: PHP 7.4 (Exponential 6.0.15 and later).**
 > On PHP 7.4 the software is designed to be usable, but there is no bug-fix or security commitment
 > specific to PHP 7.4 (use it at your own risk), and the features that need PHP 8 are not available.
 
@@ -90,7 +90,7 @@ this metapackage, 4.6.x on PHP 7.4 and 3.x on PHP 8.0 and 8.1 could not be resol
 
 The kernel lists the library under `suggest` and `require-dev` instead: the kernel installed on its own
 (`composer create-project`, or `composer install` in a checkout) installs it on every PHP version from
-7.4 to 8.5, 4.6.x on PHP 8.0 and later and 5.x install version 15 themselves, and anywhere else
+7.4 to 8.6, 4.6.x on PHP 8.0 and later and 5.x install version 15 themselves, and anywhere else
 `composer require webonyx/graphql-php:^15.32.3` adds it. Without it, or with a platform's 0.13 or 14,
 only the kernel's GraphQL API is unavailable, and says why (`./console exp:graphql:status`).
 
