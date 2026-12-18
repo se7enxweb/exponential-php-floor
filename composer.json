@@ -13,7 +13,7 @@
     "license": "GPL-2.0-or-later",
     "require": {
         "php": ">=8.4",
-        "mcp/sdk": "^0.10",
+        "mcp/sdk": "^0.9 || ^0.10",
         "nyholm/psr7": "^1.8",
         "se7enxweb/bccie": "~1.1.21",
         "se7enxweb/cjw_newsletter": "~5.2.0",
