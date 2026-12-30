@@ -128,3 +128,7 @@ On PHP 7.4 Composer leaves out what cannot run there, and the kernel says so ins
 ## License
 
 GNU General Public License v2.0 (or any later version), like Exponential.
+
+## Copyright
+
+Copyright (C) 1998 - 2026 Exponential Foundation and 7x; All rights reserved.
